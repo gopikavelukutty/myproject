@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>login</title>
+        <link rel="stylesheet" href="regilogin.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2>Login</h2>
+            <form method="POST">
+                {% csrf_token %}
+                <label>Email</label>
+                <input type="email" name="email" placeholder="enter your email" required>
+                <label>password</label>
+                <input type="password" name="password" placeholder="enter password" required>
+                <button type="submit">Login</button>
+                <p class="link">Don't have an account?
+                    <a href="/register/">Create one</a>
+                </p>
+            </form>
+        </div>
+    </body>
+</html>

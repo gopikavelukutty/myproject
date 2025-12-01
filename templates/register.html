@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>register</title>
+        <link rel="stylesheet" href="regilogin.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2>create account</h2>
+            <form method="POST">
+                {% csrf_token %}
+                <label>NAME</label>
+                <input type="text" name="name" placeholder="enter your name" required>
+                <label>Email</label>
+                <input type="email" name="email" placeholder="enter your email" required>
+                <label>Phonenumber</label>
+                <input type="text" name="Phonenumber" placeholder="enter your Phonenumber" required>
+                <label>Address</label>
+                <textarea name="address" placeholder="enter address"></textarea>
+                <label>Date of Birth</label>
+                <input type="date" name="dob" required>
+                <label>password</label>
+                <input type="password" name="password" placeholder="create password" required>
+                <button type="submit">Register</button>
+                <p class="link">Already have an account?
+                    <a href="/login/">Login</a>
+                </p>
+            </form>
+        </div>
+    </body>
+</html>
